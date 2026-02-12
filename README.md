@@ -1,1 +1,1 @@
-# assignment1CIV
+Welcome to my CE187 repo
